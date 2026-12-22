@@ -1,23 +1,50 @@
 ![Ahmed Emad — PHP Backend Developer](./banner.png)
 
-I build Laravel APIs and web apps, with a focus on how people book services, manage teams, and learn online.
+<p align="center">
+  <img src="./intro.svg" width="500" alt="From Laravel routes to working APIs.">
+</p>
 
-## Tech stack
+<p align="center">
+  <a href="#projects-2026"><img alt="Portfolio — 19 projects" src="https://img.shields.io/badge/Portfolio-19_projects-087f70?style=flat-square&amp;logo=github&amp;logoColor=white"></a>
+  <a href="https://github.com/30o0mda?tab=repositories"><img alt="Browse GitHub repositories" src="https://img.shields.io/badge/GitHub-Repositories-2463ad?style=flat-square&amp;logo=github&amp;logoColor=white"></a>
+</p>
 
-![PHP](https://img.shields.io/badge/PHP-161B22?style=for-the-badge&logo=php&logoColor=AEB2F9)
-![MySQL](https://img.shields.io/badge/MySQL-161B22?style=for-the-badge&logo=mysql&logoColor=66B4DB)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161B22?style=for-the-badge&logo=postgresql&logoColor=82B4E5)
-![Postman](https://img.shields.io/badge/Postman-161B22?style=for-the-badge&logo=postman&logoColor=FF6C37)
-![Docker](https://img.shields.io/badge/Docker-161B22?style=for-the-badge&logo=docker&logoColor=2496ED)
-<br>
-![Blade](https://img.shields.io/badge/Blade-161B22?style=for-the-badge&logo=laravel&logoColor=FF453A)
-![HTML](https://img.shields.io/badge/HTML-161B22?style=for-the-badge&logo=html5&logoColor=FF673D)
-![CSS](https://img.shields.io/badge/CSS-161B22?style=for-the-badge&logo=css&logoColor=A78BFA)
-![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![Git](https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white)
+## 👋 About Me
 
-## Projects · 2026
+I'm **Ahmed Emad**, a **PHP backend developer**. I build Laravel APIs for web, mobile, and desktop apps.
+
+I like working on the rules behind everyday actions. Who approves a leave request? What happens when a booking changes? How can a teacher see where a student struggled on a test?
+
+- 🧩 I build **multi-tenant applications** for HR and education.
+- 🗄️ I work with **MySQL and PostgreSQL** to model bookings, approvals, and learning records.
+- 🧪 I use **Postman** to test APIs and build tools that turn Laravel routes into draft collections.
+
+## 🧰 Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=php,laravel,mysql,postgres,postman,docker&amp;theme=dark" alt="PHP, Laravel Blade, MySQL, PostgreSQL, Postman and Docker">
+  <br>
+  <img src="https://skillicons.dev/icons?i=html,css,js,git,github&amp;theme=dark" alt="HTML, CSS, JavaScript, Git and GitHub">
+</p>
+
+**Backend & architecture** · PHP · Laravel · REST APIs · Multi-tenancy  
+**Data & tools** · MySQL · PostgreSQL · Postman · Docker · Git · GitHub  
+**Web interfaces** · Laravel Blade · HTML · CSS · JavaScript
+
+## 📊 GitHub Overview
+
+<p align="center">
+  <img src="./activity.svg" width="49%" alt="2026 activity — 4,511 contributions, 2,095 commits, 2,411 pull requests opened and 207 active days">
+  <img src="./languages.svg" width="49%" alt="Eight public repositories with a primary language — six PHP, one CSS and one JavaScript">
+</p>
+
+<h3 align="center">🐍 Contributions</h3>
+
+![Contribution calendar from January 1 through December 22, 2026](./contributions.svg)
+
+<sub>Snapshot taken December 22, 2026. Activity includes private contributions. Languages reflect public repositories with a primary language.</sub>
+
+## Projects 2026
 
 | Project | What I worked on |
 | :--- | :--- |
