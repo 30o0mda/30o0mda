@@ -1,5 +1,10 @@
 ![Ahmed Emad — PHP Backend Developer](./banner.png)
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/ahmed-emad-561382159/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square" alt="Connect with Ahmed Emad on LinkedIn"></a>
+  <a href="https://github.com/30o0mda?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-187662?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Browse GitHub repositories"></a>
+</p>
+
 <details>
 <summary><strong>📂 Projects · 2026 — Explore all 19 projects</strong></summary>
 
@@ -77,18 +82,18 @@ I work on systems that help teams manage bookings, run courses, and handle emplo
 ## 📊 GitHub Overview
 
 <p align="center">
-  <img width="33%" src="./activity.svg" alt="2026 activity through Dec 22 — 4,511 contributions, 2,095 commits, 2,411 pull requests, 207 active days and 19 projects">
-  <img width="33%" src="./languages.svg" alt="Primary languages of public repositories — PHP 6, CSS 1, JavaScript 1">
+  <img width="33%" src="./activity.svg?v=107e28d" alt="2026 activity through Dec 22 — 4,511 contributions, 2,095 commits, 2,411 pull requests, 207 active days and 19 projects">
+  <img width="33%" src="./languages.svg?v=107e28d" alt="Primary languages of public repositories — PHP 6, CSS 1, JavaScript 1">
 </p>
 
 <h3 align="center">🐍 Contributions</h3>
 
 <p align="center">
-  <img width="100%" src="./contributions.svg" alt="Animated contribution calendar from January 1 to December 22, 2026">
+  <img width="100%" src="./contributions.svg?v=107e28d" alt="Animated contribution calendar from January 1 to December 22, 2026">
 </p>
 
 ---
 
 <p align="center">
-  <img width="100%" src="./intro.svg" alt="Always learning, building, and improving — one commit at a time.">
+  <img width="100%" src="./intro.svg?v=107e28d" alt="Always learning, building, and improving — one commit at a time.">
 </p>
