@@ -1,50 +1,9 @@
 ![Ahmed Emad — PHP Backend Developer](./banner.png)
 
-<p align="center">
-  <img src="./intro.svg" width="500" alt="From Laravel routes to working APIs.">
-</p>
+<details>
+<summary><strong>📂 Projects · 2026 — Explore all 19 projects</strong></summary>
 
-<p align="center">
-  <a href="#projects-2026"><img alt="Portfolio — 19 projects" src="https://img.shields.io/badge/Portfolio-19_projects-087f70?style=flat-square&amp;logo=github&amp;logoColor=white"></a>
-  <a href="https://github.com/30o0mda?tab=repositories"><img alt="Browse GitHub repositories" src="https://img.shields.io/badge/GitHub-Repositories-2463ad?style=flat-square&amp;logo=github&amp;logoColor=white"></a>
-</p>
-
-## 👋 About Me
-
-I'm **Ahmed Emad**, a **PHP backend developer**. I build Laravel APIs for web, mobile, and desktop apps.
-
-I like working on the rules behind everyday actions. Who approves a leave request? What happens when a booking changes? How can a teacher see where a student struggled on a test?
-
-- 🧩 I build **multi-tenant applications** for HR and education.
-- 🗄️ I work with **MySQL and PostgreSQL** to model bookings, approvals, and learning records.
-- 🧪 I use **Postman** to test APIs and build tools that turn Laravel routes into draft collections.
-
-## 🧰 Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=php,laravel,mysql,postgres,postman,docker&amp;theme=dark" alt="PHP, Laravel Blade, MySQL, PostgreSQL, Postman and Docker">
-  <br>
-  <img src="https://skillicons.dev/icons?i=html,css,js,git,github&amp;theme=dark" alt="HTML, CSS, JavaScript, Git and GitHub">
-</p>
-
-**Backend & architecture** · PHP · Laravel · REST APIs · Multi-tenancy  
-**Data & tools** · MySQL · PostgreSQL · Postman · Docker · Git · GitHub  
-**Web interfaces** · Laravel Blade · HTML · CSS · JavaScript
-
-## 📊 GitHub Overview
-
-<p align="center">
-  <img src="./activity.svg" width="49%" alt="2026 activity — 4,511 contributions, 2,095 commits, 2,411 pull requests opened and 207 active days">
-  <img src="./languages.svg" width="49%" alt="Eight public repositories with a primary language — six PHP, one CSS and one JavaScript">
-</p>
-
-<h3 align="center">🐍 Contributions</h3>
-
-![Contribution calendar from January 1 through December 22, 2026](./contributions.svg)
-
-<sub>Snapshot taken December 22, 2026. Activity includes private contributions. Languages reflect public repositories with a primary language.</sub>
-
-## Projects 2026
+### Featured projects
 
 | Project | What I worked on |
 | :--- | :--- |
@@ -55,8 +14,7 @@ I like working on the rules behind everyday actions. Who approves a leave reques
 | **Real Estate** | Worked on property listings, photos, similar properties, and broker profiles that buyers can follow. |
 | **Skillar AI** | Added placement test answer history and improved how teachers review questions and student results. |
 
-<details>
-<summary><strong>13 more projects from 2026</strong></summary>
+
 
 ### Education and team management
 
@@ -87,3 +45,50 @@ I like working on the rules behind everyday actions. Who approves a leave reques
 | **[Blade Project](https://github.com/30o0mda/blade_project)** | A Laravel site with public pages and a localized admin dashboard behind sign-in. |
 
 </details>
+
+---
+
+## 👋 About Me
+
+I'm **Ahmed Emad**, a **PHP backend developer** building web applications and APIs with **Laravel**.
+
+I work on systems that help teams manage bookings, run courses, and handle employee requests. I like turning complex business rules into clear steps that people can follow.
+
+- 🧩 Building **multi-tenant SaaS platforms** for education and HR
+- 🗄️ Designing data models with **MySQL and PostgreSQL**
+- ⚡ Developing **REST APIs** for web, mobile, and desktop apps
+- 🔧 Testing endpoints and creating **Postman collections**
+- 🚀 Building **Laravel Blade** dashboards for day-to-day operations
+
+## 🧰 Tech Stack
+
+<p align="center">
+  <img align="top" width="19%" src="https://skillicons.dev/icons?i=php,laravel,mysql,postgres,html,css&amp;perline=3&amp;theme=dark" alt="PHP, Laravel Blade, MySQL, PostgreSQL, HTML and CSS">
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img align="top" width="32%" src="https://skillicons.dev/icons?i=git,github,postman,docker,js&amp;theme=dark" alt="Git, GitHub, Postman, Docker and JavaScript">
+</p>
+
+**Architecture & engineering** · Multi-tenancy · Modular architecture · Domain-driven design
+
+**Backend development** · PHP · Laravel · REST APIs · MySQL · PostgreSQL
+
+**Web & tooling** · Blade · HTML · CSS · JavaScript · Git · GitHub · Postman · Docker
+
+## 📊 GitHub Overview
+
+<p align="center">
+  <img width="33%" src="./activity.svg" alt="2026 activity through Dec 22 — 4,511 contributions, 2,095 commits, 2,411 pull requests, 207 active days and 19 projects">
+  <img width="33%" src="./languages.svg" alt="Primary languages of public repositories — PHP 6, CSS 1, JavaScript 1">
+</p>
+
+<h3 align="center">🐍 Contributions</h3>
+
+<p align="center">
+  <img width="100%" src="./contributions.svg" alt="Animated contribution calendar from January 1 to December 22, 2026">
+</p>
+
+---
+
+<p align="center">
+  <img width="100%" src="./intro.svg" alt="Always learning, building, and improving — one commit at a time.">
+</p>
